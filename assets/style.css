@@ -299,3 +299,7 @@ footer.site a:hover{color:var(--ball);text-decoration:underline}
 .price small{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;color:var(--ink-3);display:block;margin-top:6px}
 .wa{background:var(--ok);border-color:var(--ok);color:#fff}
 .wa:hover{box-shadow:4px 4px 0 var(--ball)}
+
+/* court motif: keep it off the text column, drop it entirely on small screens */
+@media(min-width:861px){.court-mark{clip-path:inset(0 0 0 44%)}}
+@media(max-width:860px){.court-mark{display:none}}
