@@ -28,16 +28,27 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 
 ## Before launch — replace these
 
-1. **WhatsApp number.** It appears in every page footer, the mobile sticky bar, and `CAMP_WA` in `assets/app.js` (currently `201000000000`). Find and replace `201000000000` with the real number in international format, no `+`.
-2. **Phone and email.** `+20 100 000 0000` and `info@rabwacamp.com`.
-3. **Prices.** `pricing.html` table **and** the `PRICES` / `WEEK_PRICES` objects in `assets/app.js` — the calculator reads from JavaScript, so both must match.
-4. **Venue.** Real club name, gate, and Google Maps link on `contact.html`.
-5. **Coach profile.** `coaches.html` — real certifications (ITF / USPTA / PTR level), years coaching, playing history. Parents check exactly this.
-6. **Photos.** Every `.slot` block is a labelled placeholder. Replace with real images at 1600×1000 (WebP), plus a 1200×630 `assets/og.png` for link previews.
-7. **Legal page.** Legal entity, commercial registration number, and an **Arabic** version of the privacy notice — required under Egyptian PDPL, not optional.
-8. **Test the form end to end** on a real phone: submit → WhatsApp opens → message contains every field → price is correct.
+1. **Photos.** Every `.slot` block is a labelled placeholder. Replace with real images at 1600×1000 (WebP), plus a 1200×630 `assets/og.png` for link previews.
+2. **Venue.** Real club name, gate and Google Maps link on `contact.html` — it must match the Google Business Profile exactly.
+3. **Coach profile.** `coaches.html` needs real certifications (ITF / USPTA / PTR level), years coaching and playing history. This is the block parents check hardest.
+4. **Email address.** Still `info@rabwacamp.com` — change if the camp uses a different one.
+5. **Legal page.** Legal entity, commercial registration number, and an **Arabic** version of the privacy notice — required under Egyptian PDPL, not optional.
+6. **Test the form end to end** on a real phone: submit → WhatsApp opens → message contains every field → price is correct.
 
----
+### Done and live
+
+- **WhatsApp / phone:** `+20 110 366 0450` (`201103660450`) in every footer, the sticky bar, and `CAMP_WA` in `assets/app.js`.
+- **Prices:** per training day, paid per week — adults EGP 800/day over a 5-day week (EGP 4,000/week) or EGP 900 for single days; juniors EGP 700/day on 3 days (2,100/week) or EGP 620/day on 5 days (3,100/week).
+- **Meals:** healthy meals included for the adult group; juniors bring a snack.
+
+## Where the prices live (two places, both must match)
+
+| Place | What |
+|---|---|
+| `pricing.html` | the rate card table, the three headline cards, and the cost-per-hour table |
+| `assets/app.js` | the `PLANS` object — `rate` (per day) and `days` (per week) per option |
+
+The calculator multiplies `rate × days × weeks` and states the weekly amount, because payment is taken weekly.
 
 ## Local preview
 
