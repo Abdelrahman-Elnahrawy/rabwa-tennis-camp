@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register — RABWA Tennis Camp</title>
+<meta name="description" content="Register for the RABWA two-week winter tennis camp. Two minutes, no account, no card online — the form sends your details straight to the camp on WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230B1220'/%3E%3Ccircle cx='50' cy='50' r='26' fill='%23D8F32A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="dot"></span><span>RABWA<small>Tennis Camp · Cairo</small></span></a>
+    <button class="burger" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main" id="main-nav" aria-label="Main">
+      <a href="program.html">Program</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="coaches.html">Coaches</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+      <a class="cta" href="register.html" aria-current="page">Register</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="tight" style="padding-top:clamp(32px,5vw,60px)">
+  <div class="wrap">
+    <p class="eyebrow">Register</p>
+    <h1 class="h2" style="font-size:clamp(2.2rem,6vw,4rem);margin-top:14px;max-width:22ch">Hold a place<br>in two minutes</h1>
+    <p class="lede" style="margin-top:18px">Fill this in and it opens WhatsApp with everything pre-written — you just press send. We reply with confirmation and payment details. A place is held 72 hours pending the deposit.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap split" style="grid-template-columns:1.4fr .8fr;align-items:start">
+
+    <form class="reg" id="reg-form" novalidate>
+      <fieldset>
+        <legend>Player</legend>
+        <div class="two-up">
+          <div class="field">
+            <label for="player">Player full name *</label>
+            <input id="player" name="player" type="text" autocomplete="name" required placeholder="Full name as on ID">
+          </div>
+          <div class="field">
+            <label for="age">Age *</label>
+            <input id="age" name="age" type="number" min="5" max="30" required placeholder="e.g. 13">
+          </div>
+        </div>
+        <div class="two-up" style="margin-top:18px">
+          <div class="field">
+            <label for="level">Current level *</label>
+            <select id="level" name="level" required>
+              <option value="">Select…</option>
+              <option>Beginner — recreational</option>
+              <option>Intermediate — club player</option>
+              <option>Advanced — tournament player</option>
+              <option>National ranking</option>
+              <option>ITF / professional</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="experience">Years playing</label>
+            <input id="experience" name="experience" type="text" inputmode="numeric" placeholder="e.g. 4">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Group</legend>
+        <div class="field">
+          <label for="g1"><input type="radio" id="g1" name="group" value="Performance (14–25)" required> Performance — ages 14–25, advanced / competitive</label>
+          <label for="g2" style="margin-top:8px"><input type="radio" id="g2" name="group" value="Junior Competitive (under 14)"> Junior Competitive — under 14</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Weeks</legend>
+        <div class="field">
+          <label for="w1"><input type="checkbox" id="w1" name="weeks" value="Week 1 (27–31 Dec 2026)"> Week 1 — 27–31 December 2026</label>
+          <label for="w2" style="margin-top:8px"><input type="checkbox" id="w2" name="weeks" value="Week 2 (3–7 Jan 2027)"> Week 2 — 3–7 January 2027</label>
+        </div>
+        <p class="hint" style="margin:10px 0 0">Select both for the full 10-day camp (full-camp fee applies).</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Parent / guardian contact</legend>
+        <div class="two-up">
+          <div class="field">
+            <label for="parent">Full name *</label>
+            <input id="parent" name="parent" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone / WhatsApp *</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+20 1XX XXX XXXX">
+          </div>
+        </div>
+        <div class="field" style="margin-top:18px">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+        <p class="hint" style="margin:10px 0 0">Players 18 or over may put their own details here.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Safety</legend>
+        <div class="field">
+          <label for="medical">Medical conditions, allergies or medication</label>
+          <textarea id="medical" name="medical" rows="3" placeholder="Asthma, allergy, previous injury, medication… write 'none' if nothing applies"></textarea>
+        </div>
+        <div class="field" style="margin-top:18px">
+          <label for="emergency">Emergency contact (name and number) *</label>
+          <input id="emergency" name="emergency" type="text" required placeholder="Name — +20 …">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Payment preference</legend>
+        <div class="field">
+          <label for="payment">How would you like to pay the deposit? *</label>
+          <select id="payment" name="payment" required>
+            <option value="">Select…</option>
+            <option>InstaPay</option>
+            <option>Bank transfer</option>
+            <option>Cash at the club</option>
+            <option>Card payment link</option>
+          </select>
+        </div>
+        <p class="hint" style="margin:10px 0 0">Payment details are sent by WhatsApp after we confirm the place. Nothing is charged on this page.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Consent</legend>
+        <div class="check">
+          <input type="checkbox" id="consent-waiver" name="consent-waiver" required>
+          <label for="consent-waiver">I have read and accept the camp terms and the participation waiver. I confirm the player is medically fit to take part and that the medical information above is accurate. <span class="mono">*</span></label>
+        </div>
+        <div class="check" style="margin-top:12px">
+          <input type="checkbox" id="consent-data" name="consent-data" required>
+          <label for="consent-data">I consent to the camp storing these details for the purposes of running the camp and contacting me about it. <span class="mono">*</span></label>
+        </div>
+        <div class="check" style="margin-top:12px">
+          <input type="checkbox" id="consent-media" name="consent-media">
+          <label for="consent-media">Optional — I allow photos and video of the player to be used on the camp's website and social media. I can withdraw this at any time by message.</label>
+        </div>
+      </fieldset>
+
+      <div class="card" style="border:2px solid var(--ink);display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap">
+        <div>
+          <p class="mono muted" style="margin:0">Estimated total</p>
+          <p style="font-family:var(--display);font-size:1.5rem;margin:4px 0 0" id="price-out">Select a group and at least one week</p>
+        </div>
+        <button class="btn ball" type="submit" style="min-height:56px">Send on WhatsApp →</button>
+      </div>
+
+      <div id="reg-done" class="note" hidden>
+        <strong>WhatsApp should have opened.</strong> If it didn't, <a class="wa-link" href="https://wa.me/201000000000" target="_blank" rel="noopener">tap here to send your registration</a>. Keep the message as it is — it has everything we need.
+      </div>
+
+      <p class="small muted">No payment is taken on this website. Nothing is stored on a server — the form composes a message and hands it to WhatsApp.</p>
+    </form>
+
+    <aside>
+      <div class="card" style="border-top:3px solid var(--ball)">
+        <h3 class="h3">What happens next</h3>
+        <ol style="padding-left:1.2em;margin-top:12px">
+          <li>You send the WhatsApp message.</li>
+          <li>We confirm the place and send payment details — usually within a few hours.</li>
+          <li>You pay the deposit by InstaPay, transfer or cash.</li>
+          <li>You get a confirmation message, the parent pack and the day-1 checklist.</li>
+        </ol>
+        <hr class="rule" style="margin:20px 0">
+        <p class="mono muted" style="margin:0 0 6px">Deposit</p>
+        <p style="font-family:var(--display);font-size:1.4rem;margin:0">EGP 4,750 / 3,250</p>
+        <p class="small muted" style="margin:6px 0 0">Performance / Junior, full camp. Half the fee, held against the balance.</p>
+        <hr class="rule" style="margin:20px 0">
+        <p class="mono muted" style="margin:0 0 6px">Questions first?</p>
+        <p class="small" style="margin:0">WhatsApp the head coach directly — <a href="https://wa.me/201000000000">+20 100 000 0000</a>. Placeholder number: replace before launch.</p>
+      </div>
+
+      <div class="card" style="margin-top:18px">
+        <h3 class="h3">Data note</h3>
+        <p class="small" style="margin:10px 0 0">Details are used to run the camp, contact you about it, and keep the medical record on site during the sessions. Children's data is treated as sensitive: guardian consent is required, it is not shared for marketing, and it is deleted after the season unless you ask us to keep it. Full notice on the <a href="legal.html">privacy page</a>.</p>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>RABWA Tennis Camp</h4>
+        <p style="font-family:var(--display);font-size:1.5rem;text-transform:uppercase;line-height:1;color:#fff;margin-bottom:12px">Ten days.<br>One standard.</p>
+        <p class="small" style="color:#9FB0C9">Winter intensive 27 Dec 2026 – 7 Jan 2027.<br>6th of October City, Giza, Egypt.</p>
+      </div>
+      <div>
+        <h4>Camp</h4>
+        <p><a href="program.html">Program</a><br><a href="schedule.html">Schedule</a><br><a href="pricing.html">Pricing</a><br><a href="coaches.html">Coaches</a></p>
+      </div>
+      <div>
+        <h4>Info</h4>
+        <p><a href="faq.html">FAQ</a><br><a href="contact.html">Contact</a><br><a href="legal.html">Privacy &amp; terms</a><br><a href="register.html">Register</a></p>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <p><a href="https://wa.me/201000000000">WhatsApp</a><br><a href="tel:+201000000000">+20 100 000 0000</a><br><a href="mailto:info@rabwacamp.com">info@rabwacamp.com</a></p>
+        <p class="small" style="color:#9FB0C9">Head coach: Walid Mazen</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> RABWA Tennis Camp</span>
+      <span>Placeholder contact details — replace before launch</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="btn wa" href="https://wa.me/201000000000">WhatsApp us</a>
+  <a class="btn ball" href="register.html">Register</a>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
