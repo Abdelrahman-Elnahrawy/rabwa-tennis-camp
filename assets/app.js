@@ -154,7 +154,7 @@
     function summary(data, total) {
       return [
         'Player: ' + data.player + ' (' + data.age + ')',
-        'Group: ' + (data.group === 'performance' ? 'Performance (14–25)' : 'Junior Competitive (under 14)'),
+        'Group: ' + (data.group === 'performance' ? 'Performance (14–25)' : 'Junior Competitive (ages 10–13)'),
         'Attendance: ' + data.attendance,
         'Weeks: ' + data.weeks.join(' + '),
         'Estimated total: EGP ' + total.toLocaleString('en-US')

@@ -1,5 +1,5 @@
 # RABWA Tennis Camp — Professional Programme Review
-### Two-week winter intensive · 27–31 Dec 2026 and 3–7 Jan 2027 · 3 courts · Groups A (14–25) and B (under 14)
+### Two-week winter intensive · 27–31 Dec 2026 and 3–7 Jan 2027 · 3 courts · Groups A (14–25) and B (ages 10–13)
 
 Prepared against ITF, USTA and sports-medicine guidance. **Official federation guidance is marked [FED]; coaching best practice is marked [BP]; peer-reviewed literature marked [PEER].**
 
@@ -44,7 +44,7 @@ Prepared against ITF, USTA and sports-medicine guidance. **Official federation g
 4. **Under-18 variant at 4.0 h/day** (2 h tennis AM, 60 min fitness, 1.5 h tennis PM), individually monitored.
 5. Daily wellness check (sleep, soreness, motivation, hydration) able to reduce one player's load without removing them from camp.
 
-### A.3 Group B (under 14) — proposed vs. reference
+### A.3 Group B (ages 10–13) — proposed vs. reference
 
 | Metric | Proposed (single group) | Reference | Assessment |
 |---|---|---|---|
@@ -59,9 +59,9 @@ Prepared against ITF, USTA and sports-medicine guidance. **Official federation g
 
 | Band | Tennis/day | Athletic development/day | Daily total | Weekly |
 |---|---|---|---|---|
-| Under 10 | 1.5 h | 0.5 h | 2.0 h | 10 h |
+| Age 10 | 1.5 h | 0.5 h | 2.0 h | 10 h |
 | 11–12 | 1.5 h | 0.5 h | 2.0 h | 10 h |
-| 13–14 | 1.75 h | 0.75 h | 2.5 h | 12.5 h |
+| Age 13 | 1.75 h | 0.75 h | 2.5 h | 12.5 h |
 
 All three bands stay inside 16 h/week and inside the "weekly hours ≤ age" rule for every player in the band (10 ≤ 10; 10 ≤ 11; 12.5 ≤ 13), organised tennis never exceeds 8.75 h/week, and injury prevention is scheduled every day inside athletic development.
 
@@ -100,9 +100,9 @@ All three bands stay inside 16 h/week and inside the "weekly hours ≤ age" rule
 
 | Band | Technical focus | Tactical focus | Athletic development |
 |---|---|---|---|
-| Under 10 | Grip, swing shape, contact point, balance; red/orange ball where appropriate | Target tennis, cooperative rallies, mini-tennis games | ABCs — agility, balance, coordination, speed; play-based; **no formal loaded strength, no laps as punishment** |
+| Age 10 | Grip, swing shape, contact point, balance; red/orange ball where appropriate | Target tennis, cooperative rallies, mini-tennis games | ABCs — agility, balance, coordination, speed; play-based; **no formal loaded strength, no laps as punishment** |
 | 11–12 | Forehand and backhand shape under movement, first serve technique, split-step timing | Scored drills, first tactical patterns, doubles positioning | Speed ladder, hops, bodyweight strength, med-ball throws, coordination |
-| 13–14 | Backhand development, serve rhythm, return, movement patterns | Point construction, serve + first ball, match scoring rules | Speed and agility with decision cue, light loaded strength (technique first), prevention circuit, growth-spurt monitoring |
+| Age 13 | Backhand development, serve rhythm, return, movement patterns | Point construction, serve + first ball, match scoring rules | Speed and agility with decision cue, light loaded strength (technique first), prevention circuit, growth-spurt monitoring |
 
 ---
 
@@ -138,15 +138,15 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 
 | Age | Volume of athletic development | Content rules |
 |---|---|---|
-| Under 10 | 30 min | Play-based ABCs. No loaded barbells, no formal strength programme, no distance running. Skill acquisition is the training. |
-| 10–12 | 30 min | Bodyweight, med-ball, hops, coordination. Introduce movement quality; avoid maximal loads and repetitive heavy eccentrics. |
-| 13–14 | 45 min | Light loaded strength begins — technique before load. Monitor growth spurt: if joint pain is reported at the knee, heel or shoulder, reduce jumping and serving volume immediately. |
+| Age 10 | 30 min | Play-based ABCs. No loaded barbells, no formal strength programme, no distance running. Skill acquisition is the training. |
+| 11–12 | 30 min | Bodyweight, med-ball, hops, coordination. Introduce movement quality; avoid maximal loads and repetitive heavy eccentrics. |
+| Age 13 | 45 min | Light loaded strength begins — technique before load. Monitor growth spurt: if joint pain is reported at the knee, heel or shoulder, reduce jumping and serving volume immediately. |
 
 **Hydration.** Water available on court at all times, supervised break every 20–30 min for juniors, 1 L bottle minimum. December in Egypt is mild, but the drop from summer means players arrive under-hydrated and under-acclimatised — check urine colour at sign-in for the first two days.
 
 **Nutrition.** No fasting protocols, no weight management during a camp. Carbohydrate at breakfast and lunch, protein at breakfast and dinner, a snack within 45 min of finishing. Group A's 2-hour lunch window is a training requirement, not a courtesy.
 
-**Injury prevention.** Built into daily athletic development (30 min/day for U10–U12, 45 min for U13–14) — meets the published ≥2 h/week minimum [PEER]. Emphasis: shoulder external rotation, scapular control, hamstring and calf, ankle proprioception.
+**Injury prevention.** Built into daily athletic development (30 min/day for ages 10–12, 45 min for age 13) — meets the published ≥2 h/week minimum [PEER]. Emphasis: shoulder external rotation, scapular control, hamstring and calf, ankle proprioception.
 
 **Under-12 notes.** No tournament-pressure framing, no ranking talk, no 11-point tie-breaks used as punishment. Scoring is introduced as a game rule, not a verdict on the child.
 
@@ -162,13 +162,13 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 | Live ball / cooperative rally | 4 | 12 | 2–3 |
 | Match play, singles | 2–4 | 6–12 | 1–2 + 1 floating |
 | Match play, doubles | 4 | 12 | 1–2 |
-| Fitness / athletic development | 8–10 | 24–30 | 1 S&C + 1 assistant |
+| Fitness / athletic development | 8–12 | Up to 12 | 1 S&C + 1 assistant |
 | Video / classroom | group | no limit | 1 |
 
 ### E.2 Recommended camp size
 
-- **18 players total (A 9–12, B 9–12)** — the sweet spot. Two courts for the larger group, one for the other, swap at the mid-session break. Staff: 4 (3 tennis + 1 S&C) + 1 camp assistant.
-- **24 players total** — the ceiling on three courts. Requires 5 staff, staggered blocks, and one group always off-court (fitness or video). Beyond this, players queue instead of training.
+- **12 players total (A 6–8, B 4–6)** — the camp size. Never more than 4 players on a court; the larger group takes two courts, the other takes the third, swap at the mid-session break. Staff: 4 (3 tennis + 1 S&C) + 1 camp assistant.
+- **12 is also the ceiling** — 4 players per court on three courts. Beyond this, players queue instead of training.
 - **6 per group** — the floor. Below this, drills lose competitive edge and match play repeats.
 
 ### E.3 Court allocation pattern
@@ -201,7 +201,7 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 | Group B 3.5 h/day single group | **Rejected** — split into three bands, 2 / 2.5 / 3 h |
 | Group B 90 min fitness | **Rejected** — 30 / 45 / 60 min athletic development |
 | Fri–Sat rest between weeks | **Approved** — correct and non-negotiable |
-| 3 courts, no stated cap | Cap at 24, recommended 18 |
+| 3 courts, no stated cap | Cap at 12 (4 per court) |
 | Injury prevention | Daily for juniors (inside athletic development), daily shoulder work for seniors |
 
 ### F.2 Final timetables
@@ -223,12 +223,12 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 
 **Group B — 2 to 3 h by band**
 
-| Time | U10 (2.0 h) | U11–12 (2.0 h) | U13–14 (2.5 h) |
+| Time | Age 10 (2.0 h) | 11–12 (2.0 h) | Age 13 (2.5 h) |
 |---|---|---|---|
 | 09:45 | Sign-in | Sign-in | Sign-in |
 | 10:00 | AD 30 m | AD 30 m | AD 45 m |
-| 10:30–10:40 (U13–14: 10:45–10:55) | Water/shade | Water/shade | Water/shade |
-| 10:40 (U13–14: 10:55) | Tennis 90 m | Tennis 90 m | Tennis 105 m |
+| 10:30–10:40 (age 13: 10:45–10:55) | Water/shade | Water/shade | Water/shade |
+| 10:40 (age 13: 10:55) | Tennis 90 m | Tennis 90 m | Tennis 105 m |
 | Debrief | 12:10–12:25 | 12:10–12:25 | 12:40–12:55 |
 | Finish | 12:25 | 12:25 | 12:55 |
 
@@ -238,13 +238,13 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 |---|---|---|---|
 | A adult | 4.5 h | 22.5 h | 45 h |
 | A under-18 | 4.0 h | 20.0 h | 40 h |
-| B U13–14 | 2.5 h | 12.5 h | 25 h |
-| B U11–12 | 2.0 h | 10.0 h | 20 h |
-| B U10 | 2.0 h | 10.0 h | 20 h |
+| B age 13 | 2.5 h | 12.5 h | 25 h |
+| B 11–12 | 2.0 h | 10.0 h | 20 h |
+| B age 10 | 2.0 h | 10.0 h | 20 h |
 
 ### F.4 Operational plan
 
-**Staffing** — head coach (programme, selection, reviews) · 3 court coaches · 1 S&C coach · 1 camp assistant (sign-in, water, first aid, parent comms, consent). Minimum 5 people for 18–24 players.
+**Staffing** — head coach (programme, selection, reviews) · 3 court coaches · 1 S&C coach · 1 camp assistant (sign-in, water, first aid, parent comms, consent). Minimum 5 people for up to 12 players.
 
 **Daily run-of-show** — 09:15 staff briefing (10 min: who is on which court, who is flagged from yesterday, weather) · 09:45 sign-in and wellness · sessions · 17:00 head coach writes the day's three notes (injuries, standout, tomorrow's change) · weekly Friday review with parents who ask.
 

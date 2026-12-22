@@ -155,6 +155,7 @@ nav.main a.cta:hover{background:#E7FF52;color:var(--ink)}
 .btn.ghost-light{background:transparent;border-color:#3F4C68;color:var(--paper)}
 .btn.ghost-light:hover{box-shadow:4px 4px 0 rgba(216,243,42,.9)}
 .btn-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.hero-price{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ball);align-self:center;padding-left:4px}
 
 /* ---------- sections ---------- */
 section{padding:clamp(46px,7vw,88px) 0}
