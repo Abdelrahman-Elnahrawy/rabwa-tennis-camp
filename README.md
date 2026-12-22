@@ -28,7 +28,7 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 
 ## Before launch — replace these
 
-1. **Photos.** The 10 photos now on the site (`assets/img/*.webp`) are **AI-generated concept images** supplied as visual placeholders — not real camp photos. Replace them with real photos of the camp (same filenames, 1600px wide, WebP) before launch; the mapping is in the Photos section below. The 1200×630 `assets/og.png` link preview is still a rendered placeholder card.
+1. **Photos.** Nine of the ten photos on the site (`assets/img/*.webp`) are **AI-generated concept images** supplied as visual placeholders — not real camp photos. The courts aerial (`courts-aerial.webp`) is a **real photo** of the venue. Replace the remaining nine with real photos (same filenames, 1600px wide, WebP) before launch; the mapping is in the Photos section below. The 1200×630 `assets/og.png` link preview is still a rendered placeholder card.
 2. **Venue.** Real club name, gate and Google Maps link on `contact.html` — it must match the Google Business Profile exactly.
 3. **Coach profile.** `coaches.html` needs real certifications (ITF / USPTA / PTR level), years coaching and playing history. This is the block parents check hardest.
 4. **Email address.** Still `info@rabwacamp.com` — change if the camp uses a different one.
@@ -48,7 +48,7 @@ All images live in `assets/img/` as WebP (82 quality, max 1280 px wide, ~1.5 MB 
 
 | File | Used on | Shows |
 |---|---|---|
-| `courts-aerial.webp` | `index.html` gallery (wide) | Aerial of five clay courts |
+| `courts-aerial.webp` | `index.html` gallery (wide) | Real photo — aerial of the five clay courts |
 | `analysis-bench.webp` | `index.html` gallery | Coach and player reviewing a tablet on a bench |
 | `match-clay.webp` | `index.html` gallery | Forehand rally on clay |
 | `conditioning.webp` | `index.html` gallery | Medicine-ball throw with coach watching |
