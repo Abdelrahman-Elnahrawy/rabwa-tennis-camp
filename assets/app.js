@@ -23,8 +23,10 @@
 
   /* Weekly rate card. Fees are quoted and paid PER WEEK only — no daily rates are published.
      `standard` is the list price; `weekly` is what the player pays after the 10% discount.
+     Booking BOTH weeks takes a further 10% off the two-week total (TWO_WEEK below).
      Change a number here and the visible table on pricing.html must change too. */
   var DISCOUNT = 0.10;
+  var TWO_WEEK = 0.10;
   var PLANS = {
     performance: [
       { value: 'Performance — 5 days a week', weekly: 4320, standard: 4800 },
@@ -73,11 +75,15 @@
       (PLANS[group] || []).forEach(function (p) {
         var o = document.createElement('option');
         o.value = p.value;
-        o.textContent = p.value.split('— ')[1] + ' — EGP ' + p.weekly.toLocaleString('en-US') + ' per week';
+        o.textContent = p.value.split('— ')[1] + ' — EGP ' + p.weekly.toLocaleString('en-US') + ' per week · both weeks EGP ' + twoWeekTotal(p).toLocaleString('en-US');
         attendance.appendChild(o);
       });
       if (attendance.options.length > 1) attendance.selectedIndex = 1;
       recalc();
+    }
+
+    function twoWeekTotal(p) {
+      return Math.round(p.weekly * 2 * (1 - TWO_WEEK));
     }
 
     function recalc() {
@@ -88,11 +94,16 @@
         return null;
       }
       var perWeek = plan.weekly;
-      var total = perWeek * w;
+      var total, note;
+      if (w === 2) {
+        total = twoWeekTotal(plan);
+        note = ' — 2 × ' + perWeek.toLocaleString('en-US') + ' per week, less extra 10% two-week discount · 10% discount included on each week';
+      } else {
+        total = perWeek * w;
+        note = ' — EGP ' + perWeek.toLocaleString('en-US') + ' per week · 10% discount included';
+      }
       if (priceOut) {
-        priceOut.textContent = 'EGP ' + total.toLocaleString('en-US') +
-          ' — EGP ' + perWeek.toLocaleString('en-US') + ' per week × ' +
-          w + ' week' + (w > 1 ? 's' : '') + ' · 10% discount included';
+        priceOut.textContent = 'EGP ' + total.toLocaleString('en-US') + note;
       }
       return { plan: plan, perWeek: perWeek, total: total, weeks: w };
     }
@@ -132,7 +143,8 @@
         'Photo consent: ' + (form.querySelector('#consent-media').checked ? 'yes' : 'no'),
         'Estimated total: ' + (calc
           ? 'EGP ' + calc.total.toLocaleString('en-US') + ' for ' + calc.weeks +
-            ' week(s), paid weekly at EGP ' + calc.perWeek.toLocaleString('en-US') + ' per week (10% discount included)'
+            ' week(s), paid weekly at EGP ' + calc.perWeek.toLocaleString('en-US') + ' per week (10% discount included' +
+            (calc.weeks === 2 ? ' + extra 10% two-week discount)' : ')')
           : 'see website'),
         'Meals: ' + (isAdult ? 'healthy meals included' : 'snack only (meals not included)'),
         '',
