@@ -1,6 +1,6 @@
 # RABWA Tennis Camp — website
 
-Static site for a two-week high-performance tennis camp in Sheikh Zayed, Giza, Egypt.
+Static site for a two-week high-performance tennis camp in Sheikh Zayed, Egypt.
 Camp dates: **27–31 December 2026** and **3–7 January 2027** (Sunday–Thursday, rest Friday and Saturday).
 Head coach: **Walid Mazen**.
 
