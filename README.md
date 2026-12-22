@@ -38,7 +38,7 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 ### Done and live
 
 - **WhatsApp / phone:** `+20 110 366 0450` (`201103660450`) in every footer, the sticky bar, and `CAMP_WA` in `assets/app.js`.
-- **Prices:** weekly only, no daily rates published. A 10% discount is built in: adults EGP 4,320/week (standard 4,800) or 8,640 for two weeks; juniors 2,268/week on 3 days (standard 2,520) or 3,348/week on 5 days (standard 3,720).
+- **Prices:** weekly only, no daily rates published. A 10% discount is built in: adults 4,320/week on 5 days (standard 4,800) or 2,916/week on 3 days (standard 3,240), 8,640 and 5,832 for two weeks; juniors 2,268/week on 3 days (standard 2,520) or 3,348/week on 5 days (standard 3,720).
 - **Meals:** healthy meals included for the adult group; juniors bring a snack.
 
 ## Where the prices live (two places, both must match)

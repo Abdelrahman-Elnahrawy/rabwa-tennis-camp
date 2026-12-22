@@ -27,7 +27,8 @@
   var DISCOUNT = 0.10;
   var PLANS = {
     performance: [
-      { value: 'Performance — 5 days a week', weekly: 4320, standard: 4800 }
+      { value: 'Performance — 5 days a week', weekly: 4320, standard: 4800 },
+      { value: 'Performance — 3 days a week', weekly: 2916, standard: 3240 }
     ],
     junior: [
       { value: 'Junior — 3 days a week', weekly: 2268, standard: 2520 },
@@ -75,7 +76,7 @@
         o.textContent = p.value.split('— ')[1] + ' — EGP ' + p.weekly.toLocaleString('en-US') + ' per week';
         attendance.appendChild(o);
       });
-      if (attendance.options.length === 2) attendance.selectedIndex = 1;
+      if (attendance.options.length > 1) attendance.selectedIndex = 1;
       recalc();
     }
 
