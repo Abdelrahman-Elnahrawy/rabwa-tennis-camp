@@ -28,7 +28,7 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 
 ## Before launch — replace these
 
-1. **Photos.** Every `.slot` block is a labelled placeholder. Replace with real images at 1600×1000 (WebP), plus a 1200×630 `assets/og.png` for link previews.
+1. **Photos.** The 10 photos now on the site (`assets/img/*.webp`) are **AI-generated concept images** supplied as visual placeholders — not real camp photos. Replace them with real photos of the camp (same filenames, 1600px wide, WebP) before launch; the mapping is in the Photos section below. The 1200×630 `assets/og.png` link preview is still a rendered placeholder card.
 2. **Venue.** Real club name, gate and Google Maps link on `contact.html` — it must match the Google Business Profile exactly.
 3. **Coach profile.** `coaches.html` needs real certifications (ITF / USPTA / PTR level), years coaching and playing history. This is the block parents check hardest.
 4. **Email address.** Still `info@rabwacamp.com` — change if the camp uses a different one.
@@ -40,6 +40,25 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 - **WhatsApp / phone:** `+20 110 366 0450` (`201103660450`) in every footer, the sticky bar, and `CAMP_WA` in `assets/app.js`.
 - **Prices:** weekly only, no daily rates published. A 10% discount is built in: adults 4,320/week on 5 days (standard 4,800) or 2,916/week on 3 days (standard 3,240), 8,640 and 5,832 for two weeks; juniors 2,268/week on 3 days (standard 2,520) or 3,348/week on 5 days (standard 3,720).
 - **Meals:** healthy meals included for the adult group; juniors bring a snack.
+
+## Photos
+
+All images live in `assets/img/` as WebP (82 quality, max 1280 px wide, ~1.5 MB total).
+
+| File | Used on | Shows |
+|---|---|---|
+| `courts-aerial.webp` | `index.html` gallery (wide) | Aerial of five clay courts |
+| `analysis-bench.webp` | `index.html` gallery | Coach and player reviewing a tablet on a bench |
+| `match-clay.webp` | `index.html` gallery | Forehand rally on clay |
+| `conditioning.webp` | `index.html` gallery | Medicine-ball throw with coach watching |
+| `meal.webp` | `index.html` gallery | Lunch plate (adult group meal) |
+| `gear.webp` | `index.html` gallery | Kit flat lay |
+| `ball-strings.webp` | `index.html` gallery | Macro of ball on strings |
+| `serve.webp` | `index.html` — "The shape of a day" | Serve on clay |
+| `coach-walid.webp` | `coaches.html` | Head coach portrait (2:3) |
+| `juniors-coaching.webp` | `program.html` — Sources panel | Coach briefing with two juniors |
+
+Gallery captions are in `index.html`; image boxes use CSS `aspect-ratio` + `object-fit: cover`, so replacement files can be any orientation, though 4:3, 16:9 (aerial) and 2:3 (portrait) need the least cropping.
 
 ## Where the prices live (two places, both must match)
 
