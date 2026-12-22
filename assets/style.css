@@ -28,7 +28,7 @@ html{-webkit-text-size-adjust:100%}
 body{
   margin:0;
   background:var(--paper);
-  color:var(--ink);
+  color:#1A1F1C;
   font-family:var(--body);
   font-size:17px;
   line-height:1.6;
@@ -150,7 +150,7 @@ nav.main a.cta:hover{background:#CC5F38;color:#F7F3EA}
   transition:transform .12s ease,background .12s ease,color .12s ease;
 }
 .btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ball)}
-.btn.alt{background:transparent;color:var(--ink)}
+.btn.alt{background:transparent;color:#1A1F1C}
 .btn.ball{background:var(--clay);border-color:var(--clay);color:#F7F3EA;font-weight:600}
 .btn.ghost-light{background:transparent;border-color:#356350;color:var(--paper)}
 .btn.ghost-light:hover{box-shadow:4px 4px 0 rgba(216,243,42,.9)}
@@ -249,7 +249,7 @@ tr.load-low td:first-child{box-shadow:inset 4px 0 0 var(--ok)}
   min-height:210px;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;
   font-family:var(--mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);
 }
-.slot strong{display:block;font-size:.8rem;color:var(--ink);letter-spacing:.08em;margin-bottom:4px}
+.slot strong{display:block;font-size:.8rem;color:#1A1F1C;letter-spacing:.08em;margin-bottom:4px}
 
 /* form */
 form.reg{display:grid;gap:18px;max-width:760px}
