@@ -28,7 +28,7 @@
   var PLANS = {
     performance: [
       { value: 'Performance — 5 days a week', rate: 800, days: 5 },
-      { value: 'Performance — single days', rate: 900, days: 1 }
+      { value: 'Performance — single days', rate: 900, days: 1, single: true }
     ],
     junior: [
       { value: 'Junior — 3 days a week', rate: 700, days: 3 },
@@ -89,12 +89,14 @@
       var perWeek = plan.rate * plan.days;
       var total = perWeek * w;
       if (priceOut) {
-        priceOut.textContent = 'EGP ' + total.toLocaleString('en-US') +
-          ' — EGP ' + plan.rate + '/day × ' + plan.days + ' day' + (plan.days > 1 ? 's' : '') +
-          ' × ' + w + ' week' + (w > 1 ? 's' : '') +
-          ' · paid weekly: EGP ' + perWeek.toLocaleString('en-US');
+        priceOut.textContent = plan.single
+          ? 'EGP ' + plan.rate + ' per day — single-day rate, number of days confirmed on WhatsApp'
+          : 'EGP ' + total.toLocaleString('en-US') +
+            ' — EGP ' + plan.rate + '/day × ' + plan.days + ' days' +
+            ' × ' + w + ' week' + (w > 1 ? 's' : '') +
+            ' · paid weekly: EGP ' + perWeek.toLocaleString('en-US');
       }
-      return { plan: plan, perWeek: perWeek, total: total, weeks: w };
+      return { plan: plan, perWeek: perWeek, total: plan.single ? 0 : total, weeks: w };
     }
 
     form.addEventListener('change', function (e) {
@@ -131,7 +133,9 @@
         'Payment method: ' + get('payment'),
         'Photo consent: ' + (form.querySelector('#consent-media').checked ? 'yes' : 'no'),
         'Estimated total: ' + (calc
-          ? 'EGP ' + calc.total.toLocaleString('en-US') + ' for ' + calc.weeks + ' week(s), paid weekly at EGP ' + calc.perWeek.toLocaleString('en-US') + ' per week'
+          ? (calc.plan.single
+              ? 'EGP ' + calc.plan.rate + ' per single day (number of days to confirm)'
+              : 'EGP ' + calc.total.toLocaleString('en-US') + ' for ' + calc.weeks + ' week(s), paid weekly at EGP ' + calc.perWeek.toLocaleString('en-US') + ' per week')
           : 'see website'),
         'Meals: ' + (isAdult ? 'healthy meals included' : 'snack only (meals not included)'),
         '',
