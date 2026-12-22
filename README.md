@@ -1,6 +1,6 @@
 # RABWA Tennis Camp — website
 
-Static site for a two-week high-performance tennis camp in 6th of October City, Giza, Egypt.
+Static site for a two-week high-performance tennis camp in Sheikh Zayed, Giza, Egypt.
 Camp dates: **27–31 December 2026** and **3–7 January 2027** (Sunday–Thursday, rest Friday and Saturday).
 Head coach: **Walid Mazen**.
 
@@ -14,7 +14,7 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 |---|---|
 | `index.html` | Home — positioning, the two groups, why-this-camp, price snapshots |
 | `program.html` | Training volumes vs published guidance, both group programmes, intensity distribution, 3-court capacity model |
-| `schedule.html` | Full 10-day calendar for both groups + daily timetables |
+| `schedule.html` | Daily timetables for both groups, plus the rest-day protocol |
 | `coaches.html` | Head coach, team roles, what the camp promises on court |
 | `pricing.html` | Fees, deposit, payment methods for Egypt, refund policy, cost-per-hour comparison |
 | `register.html` | Registration form → composes a WhatsApp message (**no server, no payment on site**) |
@@ -40,6 +40,7 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 - **WhatsApp / phone:** `+20 110 366 0450` (`201103660450`) in every footer, the sticky bar, and `CAMP_WA` in `assets/app.js`.
 - **Prices (EGP, one week / both weeks):** adults 5 days 5000 / 8999, 3 days 3000 / 5499; juniors (10–13) 5 days 3500 / 6300, 3 days 2100 / 3999.
 - **Meals:** healthy meals included for the adult group; juniors bring a snack.
+- **Junior load cap:** every junior's weekly total stays at or below their age (U10 10 h, U11–12 10 h, U13–14 12.5 h per week; 2.0–2.5 h/day). Group A adds a daily 30-min mental-skills session and an experience-exchange Q&A with professional players (14:30–15:00, inside the lunch window).
 
 ## Photos
 
@@ -110,7 +111,7 @@ No card form on the site. Deposit is paid by InstaPay, bank transfer, cash, or a
 
 ## Docs
 
-- `docs/TRAINING-PROGRAM.md` — the coaching document behind `program.html`: load assessment, revised timetables, 10-day calendars, court allocation, junior safety, sources.
+- `docs/TRAINING-PROGRAM.md` — the coaching document behind `program.html`: load assessment, timetables, court allocation, junior safety, sources.
 - `docs/RESEARCH.md` — market/tech/legal research for the site itself.
 - `docs/CONTENT-INTAKE.md` — what to collect from the camp owner.
 

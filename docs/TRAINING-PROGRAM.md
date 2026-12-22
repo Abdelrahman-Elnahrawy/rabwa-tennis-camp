@@ -60,10 +60,12 @@ Prepared against ITF, USTA and sports-medicine guidance. **Official federation g
 | Band | Tennis/day | Athletic development/day | Daily total | Weekly |
 |---|---|---|---|---|
 | Under 10 | 1.5 h | 0.5 h | 2.0 h | 10 h |
-| 11–12 | 1.75 h | 0.75 h | 2.5 h | 12.5 h |
-| 13–14 | 2.0 h | 1.0 h | 3.0 h | 15 h |
+| 11–12 | 1.5 h | 0.5 h | 2.0 h | 10 h |
+| 13–14 | 1.75 h | 0.75 h | 2.5 h | 12.5 h |
 
-All three bands stay inside 16 h/week, all three stay inside the "hours ≤ age" rule at the top of their band, organised tennis never exceeds 10 h/week, and injury prevention is scheduled at 30 min daily (2.5 h/week).
+All three bands stay inside 16 h/week and inside the "weekly hours ≤ age" rule for every player in the band (10 ≤ 10; 10 ≤ 11; 12.5 ≤ 13), organised tennis never exceeds 8.75 h/week, and injury prevention is scheduled every day inside athletic development.
+
+**Mental skills and experience exchange (added).** Group A gets a daily 30-minute mental-skills session in the lunch window (14:30–15:00): between-point routines, breathing, scoreboard pressure, nerves on serve, a written pre-match routine — plus an experience-exchange Q&A with professional players on tour life, training habits and match-day routines. Group B's daily debrief closes with a short mental reset.
 
 ---
 
@@ -132,19 +134,19 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 
 ## D. Junior athlete safety
 
-**Is 90 minutes of fitness per day appropriate for under-14s? No.** It is roughly double the recommended athletic-development time for a 10-year-old [FED] and it is the single largest error in the proposal. Reduced to 30/45/60 min by band, and reframed: for juniors this is *athletic development*, not conditioning.
+**Is 90 minutes of fitness per day appropriate for under-14s? No.** It is roughly double the recommended athletic-development time for a 10-year-old [FED] and it is the single largest error in the proposal. Reduced to 30/30/45 min by band, and reframed: for juniors this is *athletic development*, not conditioning.
 
 | Age | Volume of athletic development | Content rules |
 |---|---|---|
 | Under 10 | 30 min | Play-based ABCs. No loaded barbells, no formal strength programme, no distance running. Skill acquisition is the training. |
-| 10–12 | 45 min | Bodyweight, med-ball, hops, coordination. Introduce movement quality; avoid maximal loads and repetitive heavy eccentrics. |
-| 13–14 | 60 min | Light loaded strength begins — technique before load. Monitor growth spurt: if joint pain is reported at the knee, heel or shoulder, reduce jumping and serving volume immediately. |
+| 10–12 | 30 min | Bodyweight, med-ball, hops, coordination. Introduce movement quality; avoid maximal loads and repetitive heavy eccentrics. |
+| 13–14 | 45 min | Light loaded strength begins — technique before load. Monitor growth spurt: if joint pain is reported at the knee, heel or shoulder, reduce jumping and serving volume immediately. |
 
-**Hydration.** Water available on court at all times, supervised break every 20–30 min for juniors, 1 L bottle minimum. December in Cairo is mild, but the drop from summer means players arrive under-hydrated and under-acclimatised — check urine colour at sign-in for the first two days.
+**Hydration.** Water available on court at all times, supervised break every 20–30 min for juniors, 1 L bottle minimum. December in Egypt is mild, but the drop from summer means players arrive under-hydrated and under-acclimatised — check urine colour at sign-in for the first two days.
 
 **Nutrition.** No fasting protocols, no weight management during a camp. Carbohydrate at breakfast and lunch, protein at breakfast and dinner, a snack within 45 min of finishing. Group A's 2-hour lunch window is a training requirement, not a courtesy.
 
-**Injury prevention.** 30 min daily junior block, 2.5 h/week — meets the published ≥2 h/week minimum [PEER]. Emphasis: shoulder external rotation, scapular control, hamstring and calf, ankle proprioception.
+**Injury prevention.** Built into daily athletic development (30 min/day for U10–U12, 45 min for U13–14) — meets the published ≥2 h/week minimum [PEER]. Emphasis: shoulder external rotation, scapular control, hamstring and calf, ankle proprioception.
 
 **Under-12 notes.** No tournament-pressure framing, no ranking talk, no 11-point tie-breaks used as punishment. Scoring is introduced as a game rule, not a verdict on the child.
 
@@ -200,7 +202,7 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 | Group B 90 min fitness | **Rejected** — 30 / 45 / 60 min athletic development |
 | Fri–Sat rest between weeks | **Approved** — correct and non-negotiable |
 | 3 courts, no stated cap | Cap at 24, recommended 18 |
-| Injury prevention | Added, 2.5 h/week for juniors, daily shoulder work for seniors |
+| Injury prevention | Daily for juniors (inside athletic development), daily shoulder work for seniors |
 
 ### F.2 Final timetables
 
@@ -212,7 +214,8 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 | 10:00–11:30 | Tennis 1 — technical density | 90 m |
 | 11:30–11:50 | Refuel, shade | 20 m |
 | 11:50–13:05 | Fitness | 75 m |
-| 13:05–15:00 | Lunch and rest | 115 m |
+| 13:05–14:30 | Lunch and rest | 85 m |
+| 14:30–15:00 | Mental session + professional experience exchange | 30 m |
 | 15:00–16:30 | Tennis 2 — tactical and match | 90 m |
 | 16:30–16:45 | Cool-down and debrief | 15 m |
 
@@ -220,13 +223,14 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 
 **Group B — 2 to 3 h by band**
 
-| Time | U10 (2.0 h) | U11–12 (2.5 h) | U13–14 (3.0 h) |
+| Time | U10 (2.0 h) | U11–12 (2.0 h) | U13–14 (2.5 h) |
 |---|---|---|---|
 | 09:45 | Sign-in | Sign-in | Sign-in |
-| 10:00 | AD 30 m | AD 45 m | AD 60 m |
-| 10:30–10:40 | Water/shade | Water/shade | Water/shade |
-| 10:40 | Tennis 90 m | Tennis 105 m | Tennis 120 m |
-| Finish | 12:25 | 12:40 | 12:55 |
+| 10:00 | AD 30 m | AD 30 m | AD 45 m |
+| 10:30–10:40 (U13–14: 10:45–10:55) | Water/shade | Water/shade | Water/shade |
+| 10:40 (U13–14: 10:55) | Tennis 90 m | Tennis 90 m | Tennis 105 m |
+| Debrief | 12:10–12:25 | 12:10–12:25 | 12:40–12:55 |
+| Finish | 12:25 | 12:25 | 12:55 |
 
 ### F.3 Weekly volume
 
@@ -234,8 +238,8 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 |---|---|---|---|
 | A adult | 4.5 h | 22.5 h | 45 h |
 | A under-18 | 4.0 h | 20.0 h | 40 h |
-| B U13–14 | 3.0 h | 15.0 h | 30 h |
-| B U11–12 | 2.5 h | 12.5 h | 25 h |
+| B U13–14 | 2.5 h | 12.5 h | 25 h |
+| B U11–12 | 2.0 h | 10.0 h | 20 h |
 | B U10 | 2.0 h | 10.0 h | 20 h |
 
 ### F.4 Operational plan

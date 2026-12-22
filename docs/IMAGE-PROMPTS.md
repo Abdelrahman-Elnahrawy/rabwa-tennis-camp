@@ -15,7 +15,7 @@ Twelve images fill the site. Three are wired into labelled slots; the rest are f
 **File:** `assets/hero-warmup.webp` · **Size:** 1600×1000 · **Placement:** home page, section 03 · **Must be real:** yes
 
 ```
-Editorial sports photograph, early morning on an outdoor tennis court in Cairo in late December:
+Editorial sports photograph, early morning on an outdoor tennis court in Sheikh Zayed, Giza in late December:
 a male player in his early twenties mid-serve toss, body extended, seen from a three-quarter rear angle
 so the face is not the subject. Clay court surface with fresh sweep lines, low warm sun raking from
 the left, long soft shadows, light haze, palm silhouettes far out of focus in the background.
@@ -34,7 +34,7 @@ muted greens, no HDR. Documentary sports-book feel, not an advertisement.
 Documentary photograph of a tennis coach on court at mid-morning, holding a clipboard and pointing at
 a small tactical diagram, two teenage players listening with rackets resting on their shoulders.
 Over-the-shoulder framing so faces are secondary. Three outdoor courts visible behind them, one group
-training on the far court. Soft overcast Cairo winter light, neutral shadows, warm neutral grade,
+training on the far court. Soft overcast Cairo-area winter light, neutral shadows, warm neutral grade,
 35 mm at f/4, slight grain, unposed, reportage style.
 ```
 
