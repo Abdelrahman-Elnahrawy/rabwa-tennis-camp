@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RABWA Tennis Camp — social card 1200×630</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;padding:0}
+  .card{
+    width:1200px;height:630px;background:#0B1220;position:relative;overflow:hidden;
+    font-family:"Barlow",Arial,sans-serif;color:#F5F2EA;
+  }
+  .lines{position:absolute;inset:0}
+  .lines svg{width:100%;height:100%}
+  .inner{position:relative;z-index:2;padding:64px 72px;height:100%;box-sizing:border-box;
+    display:flex;flex-direction:column;justify-content:space-between}
+  .top{display:flex;align-items:baseline;gap:16px}
+  .dot{width:13px;height:13px;border-radius:50%;background:#D8F32A;align-self:center}
+  .brand{font-family:"Anton";font-size:30px;letter-spacing:.06em;text-transform:uppercase}
+  .kicker{font-family:"IBM Plex Mono";font-size:14px;letter-spacing:.22em;color:#8FA1BD;text-transform:uppercase;margin-left:auto}
+  h1{font-family:"Anton";font-weight:400;font-size:92px;line-height:.9;text-transform:uppercase;
+    letter-spacing:.005em;margin:0;max-width:900px}
+  h1 em{font-style:normal;color:#D8F32A}
+  .meta{display:flex;gap:0;border-top:1px solid #2C3854;padding-top:22px}
+  .meta div{padding-right:34px;margin-right:34px;border-right:1px solid #2C3854}
+  .meta div:last-child{border:0;padding-right:0;margin-right:0}
+  .meta dt{font-family:"IBM Plex Mono";font-size:12px;letter-spacing:.2em;color:#8FA1BD;text-transform:uppercase}
+  .meta dd{margin:7px 0 0;font-family:"Anton";font-size:25px;text-transform:uppercase;letter-spacing:.02em}
+  .accent-bar{position:absolute;left:0;right:0;bottom:0;height:10px;background:#D8F32A;z-index:3}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="lines" aria-hidden="true">
+    <svg viewBox="0 0 1200 630" preserveAspectRatio="xMaxYMid slice" fill="none" stroke="#D8F32A" stroke-width="1.5">
+      <line x1="760" y1="-20" x2="760" y2="650"/>
+      <line x1="900" y1="-20" x2="900" y2="650"/>
+      <line x1="1040" y1="-20" x2="1040" y2="650"/>
+      <line x1="1160" y1="-20" x2="1160" y2="650" stroke-width="7"/>
+    </svg>
+  </div>
+  <div class="inner">
+    <div class="top">
+      <span class="dot"></span>
+      <span class="brand">RABWA</span>
+      <span class="kicker">Tennis Camp · Cairo</span>
+    </div>
+    <div>
+      <h1>Ten days.<br>Two groups.<br><em>One standard.</em></h1>
+    </div>
+    <div class="meta">
+      <div><dt>Winter intensive</dt><dd>27 Dec – 7 Jan</dd></div>
+      <div><dt>Group A</dt><dd>14–25</dd></div>
+      <div><dt>Group B</dt><dd>Under 14</dd></div>
+      <div><dt>Courts</dt><dd>3</dd></div>
+    </div>
+  </div>
+  <div class="accent-bar"></div>
+</div>
+</body>
+</html>
