@@ -158,7 +158,7 @@ Week 2 repeats the shape with **match volume up and conditioning volume down** (
 
 | Activity | Players/court | On 3 courts | Staff |
 |---|---|---|---|
-| Technical drills (feeding) | 4–5 | 12–15 | 3 coaches (1/court) |
+| Technical drills (feeding) | 4 | 12 | 3 coaches (1/court) |
 | Live ball / cooperative rally | 4 | 12 | 2–3 |
 | Match play, singles | 2–4 | 6–12 | 1–2 + 1 floating |
 | Match play, doubles | 4 | 12 | 1–2 |
