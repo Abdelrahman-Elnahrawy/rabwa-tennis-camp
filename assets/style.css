@@ -303,3 +303,9 @@ footer.site a:hover{color:var(--ball);text-decoration:underline}
 /* court motif: keep it off the text column, drop it entirely on small screens */
 @media(min-width:861px){.court-mark{clip-path:inset(0 0 0 44%)}}
 @media(max-width:860px){.court-mark{display:none}}
+
+/* key-value rows stack on phones instead of squeezing the label column */
+@media(max-width:620px){
+  .kv div{grid-template-columns:1fr;gap:4px;padding:12px 14px}
+  .kv dd{font-size:.95rem}
+}
