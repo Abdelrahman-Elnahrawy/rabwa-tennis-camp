@@ -38,7 +38,7 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 ### Done and live
 
 - **WhatsApp / phone:** `+20 110 366 0450` (`201103660450`) in every footer, the sticky bar, and `CAMP_WA` in `assets/app.js`.
-- **Prices:** per training day, paid per week — adults EGP 800/day over a 5-day week (EGP 4,000/week) or EGP 900 for single days; juniors EGP 700/day on 3 days (2,100/week) or EGP 620/day on 5 days (3,100/week).
+- **Prices:** weekly only, no daily rates published. A 10% discount is built in: adults EGP 4,320/week (standard 4,800) or 8,640 for two weeks; juniors 2,268/week on 3 days (standard 2,520) or 3,348/week on 5 days (standard 3,720).
 - **Meals:** healthy meals included for the adult group; juniors bring a snack.
 
 ## Where the prices live (two places, both must match)
@@ -46,9 +46,9 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 | Place | What |
 |---|---|
 | `pricing.html` | the rate card table, the three headline cards, and the cost-per-hour table |
-| `assets/app.js` | the `PLANS` object — `rate` (per day) and `days` (per week) per option |
+| `assets/app.js` | the `PLANS` object — `weekly` (what is charged) and `standard` (list price before the 10% discount) |
 
-The calculator multiplies `rate × days × weeks` and states the weekly amount, because payment is taken weekly.
+The calculator multiplies `weekly × weeks`. Nothing on the site publishes a daily rate.
 
 ## Local preview
 

@@ -21,18 +21,17 @@
   // Nothing is stored server-side: the form composes a message and opens WhatsApp.
   var CAMP_WA = '201103660450';
 
-  /* Rate card — payment is taken PER WEEK.
-     Adults:  EGP 800 / day when booking the full 5-day week, EGP 900 / day for single days.
-     Juniors: EGP 700 / day on 3 days a week, EGP 620 / day on 5 days a week.
+  /* Weekly rate card. Fees are quoted and paid PER WEEK only — no daily rates are published.
+     `standard` is the list price; `weekly` is what the player pays after the 10% discount.
      Change a number here and the visible table on pricing.html must change too. */
+  var DISCOUNT = 0.10;
   var PLANS = {
     performance: [
-      { value: 'Performance — 5 days a week', rate: 800, days: 5 },
-      { value: 'Performance — single days', rate: 900, days: 1, single: true }
+      { value: 'Performance — 5 days a week', weekly: 4320, standard: 4800 }
     ],
     junior: [
-      { value: 'Junior — 3 days a week', rate: 700, days: 3 },
-      { value: 'Junior — 5 days a week', rate: 620, days: 5 }
+      { value: 'Junior — 3 days a week', weekly: 2268, standard: 2520 },
+      { value: 'Junior — 5 days a week', weekly: 3348, standard: 3720 }
     ]
   };
 
@@ -73,9 +72,10 @@
       (PLANS[group] || []).forEach(function (p) {
         var o = document.createElement('option');
         o.value = p.value;
-        o.textContent = p.value.split('— ')[1] + ' — EGP ' + p.rate + ' per day';
+        o.textContent = p.value.split('— ')[1] + ' — EGP ' + p.weekly.toLocaleString('en-US') + ' per week';
         attendance.appendChild(o);
       });
+      if (attendance.options.length === 2) attendance.selectedIndex = 1;
       recalc();
     }
 
@@ -86,17 +86,14 @@
         if (priceOut) priceOut.textContent = 'Select a group, attendance and at least one week';
         return null;
       }
-      var perWeek = plan.rate * plan.days;
+      var perWeek = plan.weekly;
       var total = perWeek * w;
       if (priceOut) {
-        priceOut.textContent = plan.single
-          ? 'EGP ' + plan.rate + ' per day — single-day rate, number of days confirmed on WhatsApp'
-          : 'EGP ' + total.toLocaleString('en-US') +
-            ' — EGP ' + plan.rate + '/day × ' + plan.days + ' days' +
-            ' × ' + w + ' week' + (w > 1 ? 's' : '') +
-            ' · paid weekly: EGP ' + perWeek.toLocaleString('en-US');
+        priceOut.textContent = 'EGP ' + total.toLocaleString('en-US') +
+          ' — EGP ' + perWeek.toLocaleString('en-US') + ' per week × ' +
+          w + ' week' + (w > 1 ? 's' : '') + ' · 10% discount included';
       }
-      return { plan: plan, perWeek: perWeek, total: plan.single ? 0 : total, weeks: w };
+      return { plan: plan, perWeek: perWeek, total: total, weeks: w };
     }
 
     form.addEventListener('change', function (e) {
@@ -133,9 +130,8 @@
         'Payment method: ' + get('payment'),
         'Photo consent: ' + (form.querySelector('#consent-media').checked ? 'yes' : 'no'),
         'Estimated total: ' + (calc
-          ? (calc.plan.single
-              ? 'EGP ' + calc.plan.rate + ' per single day (number of days to confirm)'
-              : 'EGP ' + calc.total.toLocaleString('en-US') + ' for ' + calc.weeks + ' week(s), paid weekly at EGP ' + calc.perWeek.toLocaleString('en-US') + ' per week')
+          ? 'EGP ' + calc.total.toLocaleString('en-US') + ' for ' + calc.weeks +
+            ' week(s), paid weekly at EGP ' + calc.perWeek.toLocaleString('en-US') + ' per week (10% discount included)'
           : 'see website'),
         'Meals: ' + (isAdult ? 'healthy meals included' : 'snack only (meals not included)'),
         '',
