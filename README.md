@@ -120,5 +120,5 @@ No card form on the site. Deposit is paid by InstaPay, bank transfer, cash, or a
 - Vanilla HTML/CSS/JS. No framework, so nothing to patch or upgrade.
 - System fallback fonts if Google Fonts is blocked (the site stays readable).
 - Mobile sticky CTA bar under 620px.
-- Palette: court-night ink `#0B1220`, paper `#F5F2EA`, optic ball `#D8F32A`, clay `#B5502E`.
+- Palette: court green `#143D2B`, clay `#B8461F`, ball lime `#D7F24A`, cream `#F7F3EA`, ink `#1A1F1C`. Type: Bricolage Grotesque (headings) + DM Sans (body). Pill buttons, 16px rounded cards.
 - Accessibility: skip link, 48px minimum tap targets, visible focus rings, labelled form fields, `prefers-reduced-motion` not currently needed (no animation beyond a 2px hover shift).
