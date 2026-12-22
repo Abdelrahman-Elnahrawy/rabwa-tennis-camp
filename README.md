@@ -38,7 +38,7 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 ### Done and live
 
 - **WhatsApp / phone:** `+20 110 366 0450` (`201103660450`) in every footer, the sticky bar, and `CAMP_WA` in `assets/app.js`.
-- **Prices:** weekly only, no daily rates published. A 10% discount is built in: adults 4,320/week on 5 days (standard 4,800) or 2,916/week on 3 days (standard 3,240); juniors 2,268/week on 3 days (standard 2,520) or 3,348/week on 5 days (standard 3,720). **Booking both weeks (5-day or 3-day) takes a further 10% off the two-week total**, rounded to the pound: adults 7,776 (5 days) or 5,249 (3 days); juniors 6,026 (5 days) or 4,082 (3 days).
+- **Prices (EGP, one week / both weeks):** adults 5 days 5000 / 8999, 3 days 3000 / 5499; juniors (10–13) 5 days 3500 / 6300, 3 days 2100 / 3999.
 - **Meals:** healthy meals included for the adult group; juniors bring a snack.
 
 ## Photos
@@ -65,9 +65,9 @@ Gallery captions are in `index.html`; image boxes use CSS `aspect-ratio` + `obje
 | Place | What |
 |---|---|
 | `pricing.html` | the rate card table, the three headline cards, and the cost-per-hour table |
-| `assets/app.js` | the `PLANS` object — `weekly` (what is charged) and `standard` (list price before the 10% discount); `TWO_WEEK` = the extra 10% when both weeks are booked |
+| `assets/app.js` and `backend/Code.gs` | the `PLANS` tables (one week, both weeks) |
 
-The calculator multiplies `weekly × weeks`, and for 2 weeks applies the extra 10% (`Math.round(weekly × 2 × 0.9)`). Nothing on the site publishes a daily rate. The site never states how many coaches are on court, and no camp week is longer than 5 days.
+Prices also appear in `index.html`, `faq.html` and `register.html`. Nothing publishes a daily rate. The site never states how many coaches are on court, and no camp week is longer than 5 days.
 
 ## Local preview
 
