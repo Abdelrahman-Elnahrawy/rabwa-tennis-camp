@@ -42,6 +42,12 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 - **Meals:** healthy meals included for the adult group; juniors bring a snack.
 - **Junior load cap:** every junior's weekly total stays at or below their age (ages 10 and 11–12: 10 h; age 13: 12.5 h per week; 2.0–2.5 h/day). Group A adds a daily 30-min mental-skills session and an experience-exchange Q&A with professional players (14:30–15:00, inside the lunch window).
 
+## Icon
+
+App icon supplied as `icon.png` (lime ball, pines and sun). Cut out and exported as:
+`favicon.ico` (16/32/48/64), `assets/favicon-32.png`, `assets/icon-192.png`, `assets/icon-512.png`,
+`assets/apple-touch-icon.png` (180, cream background) and `site.webmanifest`. Linked in the `<head>` of every page.
+
 ## Photos
 
 All images live in `assets/img/` as WebP (82 quality, max 1280 px wide, ~1.5 MB total).
