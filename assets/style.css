@@ -340,3 +340,11 @@ section.band-dark::before{margin-bottom:clamp(30px,5vw,66px)}
 .price-row span{font-size:.95rem;color:var(--ink-3)}
 .price-row strong{font-family:var(--display);font-weight:700;font-size:1.32rem;letter-spacing:-.01em;white-space:nowrap}
 @media(max-width:420px){.price-row{flex-wrap:wrap;gap:2px}}
+
+/* ---------- plan cards ---------- */
+.plans{display:grid;gap:10px;margin:18px 0 0}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.plan-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.plan-name{margin:0;font-weight:600;font-size:1rem}
+.plan-price{margin:0;font-family:var(--display);font-weight:700;font-size:1.45rem;letter-spacing:-.01em;white-space:nowrap}
+.plan-note{margin:4px 0 0;font-size:.84rem;color:var(--ink-3)}
