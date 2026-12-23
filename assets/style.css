@@ -333,3 +333,10 @@ section.band-dark::before{margin-bottom:clamp(30px,5vw,66px)}
 .fx-out{margin:14px 0 0;font-weight:500;min-height:3.2em}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---------- pricing rows ---------- */
+.price-list{margin:16px 0 0;border-top:1px solid var(--line)}
+.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.price-row span{font-size:.95rem;color:var(--ink-3)}
+.price-row strong{font-family:var(--display);font-weight:700;font-size:1.32rem;letter-spacing:-.01em;white-space:nowrap}
+@media(max-width:420px){.price-row{flex-wrap:wrap;gap:2px}}
