@@ -297,7 +297,7 @@ footer.site a{color:#F7F7EC}
 
 /* ---------- graphics and motion ---------- */
 /* ball that bounces in and lands as the headline's full stop */
-.ball-dot{display:inline-block;width:.32em;height:.32em;margin-left:.04em;background:url(ball.svg) center/contain no-repeat;animation:bounce 1.8s .3s both}
+.ball-dot{display:inline-block;width:.32em;height:.32em;margin-left:.04em;background:url(ball.svg) center/contain no-repeat;animation:bounce 1.05s .15s both}
 @keyframes bounce{0%{transform:translate(-7em,-1.6em)}25%{transform:translate(-5em,0);animation-timing-function:ease-out}45%{transform:translate(-3.4em,-1em);animation-timing-function:ease-in}65%{transform:translate(-1.8em,0);animation-timing-function:ease-out}82%{transform:translate(-.8em,-.45em);animation-timing-function:ease-in}100%{transform:none}}
 /* clay grain and net divider */
 .cell.hot{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
@@ -375,7 +375,7 @@ table.bands td:nth-child(n+4),table.bands th:nth-child(n+4){white-space:nowrap}
 /* self-drawing court */
 .court{position:absolute;inset:0;opacity:.3;pointer-events:none}
 .court svg{position:absolute;right:4%;top:5%;width:38%;height:52%}
-.court path{stroke-dasharray:1;animation:draw 2.4s ease both}
+.court path{stroke-dasharray:1;animation:draw 3.8s ease both}
 @keyframes draw{from{stroke-dashoffset:1}}
 @media(max-width:860px){.court{opacity:.12}.court svg{width:70%;height:90%}}
 
