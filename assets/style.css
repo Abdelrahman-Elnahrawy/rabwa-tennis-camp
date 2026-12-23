@@ -4,6 +4,7 @@
 :root{
   --ink:#143D2B;
   --ink-2:#1A4733;
+  --deep:#07170F;
   --ink-3:#5F6B64;
   --paper:#F7F3EA;
   --paper-2:#EFE9DC;
@@ -59,7 +60,7 @@ li{margin:0 0 .4em}
 .muted{color:var(--ink-3)}
 
 /* ---------- header ---------- */
-header.site{position:sticky;top:0;z-index:40;background:var(--ink);color:var(--paper)}
+header.site{position:sticky;top:0;z-index:40;background:var(--deep);color:var(--paper)}
 .bar{display:flex;align-items:center;gap:22px;min-height:64px}
 .brand{font-family:var(--display);font-weight:700;font-size:1.3rem;line-height:1;display:flex;align-items:center;gap:10px;text-decoration:none}
 .brand .dot{
@@ -77,7 +78,7 @@ nav.main a.cta:hover{background:#E7FF7A;color:var(--ink)}
 
 @media(max-width:900px){
   nav.main{
-    position:fixed;inset:64px 0 auto 0;background:var(--ink);
+    position:fixed;inset:64px 0 auto 0;background:var(--deep);
     flex-direction:column;align-items:flex-start;gap:0;
     padding:10px var(--gut) 22px;border-bottom:1px solid #1A4733;
     display:none;
@@ -295,7 +296,7 @@ footer.site a{color:#F7F7EC}
 
 /* ---------- graphics and motion ---------- */
 /* ball that bounces in and lands as the headline's full stop */
-.ball-dot{display:inline-block;width:.24em;height:.24em;margin-left:.04em;border-radius:50%;background:var(--ball);animation:bounce 1.8s .3s both}
+.ball-dot{display:inline-block;width:.32em;height:.32em;margin-left:.04em;background:url(ball.svg) center/contain no-repeat;animation:bounce 1.8s .3s both}
 @keyframes bounce{0%{transform:translate(-7em,-1.6em)}25%{transform:translate(-5em,0);animation-timing-function:ease-out}45%{transform:translate(-3.4em,-1em);animation-timing-function:ease-in}65%{transform:translate(-1.8em,0);animation-timing-function:ease-out}82%{transform:translate(-.8em,-.45em);animation-timing-function:ease-in}100%{transform:none}}
 /* clay grain and net divider */
 .cell.hot{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
@@ -307,9 +308,8 @@ section.band-dark::before{margin-bottom:clamp(30px,5vw,66px)}
 .cell,.card,.day{transition:transform .2s,box-shadow .2s}
 :is(.cell,.card,.day):not(:has(input,textarea)):hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(20,61,43,.14)}
 .btn{justify-content:center}
-.btn::after{content:"";width:0;height:12px;margin-left:-10px;border-radius:50%;background:radial-gradient(circle at -35% 50%,transparent 62%,#fff 64% 74%,transparent 76%) var(--ball);transition:width .2s,margin .2s,transform .4s}
-.btn:hover::after,.btn:focus-visible::after{width:12px;margin-left:0;transform:rotate(360deg)}
-.btn.ball::after{background-color:var(--clay)}
+.btn::after{content:"";width:0;height:16px;margin-left:-10px;background:url(ball.svg) center/contain no-repeat;transition:width .2s,margin .2s,transform .4s}
+.btn:hover::after,.btn:focus-visible::after{width:16px;margin-left:0;transform:rotate(360deg)}
 /* countdown, slider, timeline, load chart */
 #countdown{display:inline-block;margin:0 0 0 12px;padding:3px 12px;border:1px solid var(--ball);border-radius:999px;color:var(--ball);font-size:.85rem}
 #countdown[hidden]{display:none}
@@ -368,5 +368,21 @@ section.band-dark::before{margin-bottom:clamp(30px,5vw,66px)}
 table.bands td:nth-child(n+4),table.bands th:nth-child(n+4){white-space:nowrap}
 
 /* app icon in the header brand */
-.brand-icon{width:38px;height:38px;flex:none;padding:2px;background:var(--paper);border-radius:11px;object-fit:contain}
+.brand-icon{width:38px;height:38px;flex:none;object-fit:contain}
 @media(max-width:900px){.brand-icon{width:30px;height:30px}}
+
+/* self-drawing court */
+.court{position:absolute;inset:0;opacity:.3;pointer-events:none}
+.court svg{position:absolute;right:4%;top:5%;width:38%;height:52%}
+.court path{stroke-dasharray:1;animation:draw 2.4s ease both}
+@keyframes draw{from{stroke-dashoffset:1}}
+@media(max-width:860px){.court{opacity:.12}.court svg{width:70%;height:90%}}
+
+/* scroll: rolling ball and rising blocks */
+.rally{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:rgba(215,242,74,.2)}
+.rally::before{content:"";position:absolute;inset:0;background:var(--ball);transform-origin:left;transform:scaleX(var(--p,0))}
+.rally i{position:absolute;top:-11px;left:calc(4px + var(--p,0) * (100% - 30px));width:22px;height:22px;rotate:calc(var(--p,0) * 2160deg);background:url(ball.svg) center/contain no-repeat}
+.rv:not(.in){opacity:0}
+.rv.in{animation:rise .6s backwards}
+@keyframes rise{from{opacity:0;translate:0 34px}}
+@media print{.rv:not(.in){opacity:1}}

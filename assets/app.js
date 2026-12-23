@@ -237,3 +237,32 @@
     });
   }
 })();
+
+// ---- scroll: a ball rolls along the header, and blocks rise into view --------
+(function () {
+  var header = document.querySelector('header.site');
+  if (!header) return;
+  header.insertAdjacentHTML('beforeend', '<div class="rally" aria-hidden="true"><i></i></div>');
+  function roll() {
+    var max = document.documentElement.scrollHeight - innerHeight;
+    header.style.setProperty('--p', max > 0 ? Math.min(scrollY / max, 1) : 0);
+  }
+  addEventListener('scroll', roll, { passive: true });
+  addEventListener('resize', roll);
+  roll();
+
+  if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var seen = new IntersectionObserver(function (entries) {
+    var n = 0;
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      seen.unobserve(e.target);
+      e.target.style.animationDelay = n++ * 90 + 'ms';
+      e.target.classList.add('in');
+    });
+  }, { rootMargin: '250px 0px 250px 0px' });
+  document.querySelectorAll('.sec-head, .cell, .card, .day, .photo').forEach(function (el) {
+    el.classList.add('rv');
+    seen.observe(el);
+  });
+})();
