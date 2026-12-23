@@ -348,3 +348,16 @@ section.band-dark::before{margin-bottom:clamp(30px,5vw,66px)}
 .plan-name{margin:0;font-weight:600;font-size:1rem}
 .plan-price{margin:0;font-family:var(--display);font-weight:700;font-size:1.45rem;letter-spacing:-.01em;white-space:nowrap}
 .plan-note{margin:4px 0 0;font-size:.84rem;color:var(--ink-3)}
+
+/* ---------- pricing: standalone plan cards ---------- */
+.pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.pay-col{display:grid;gap:14px;align-content:start}
+.pay-head{padding:4px 2px 2px}
+.pay-head .tag{margin-bottom:10px}
+.plan-card{display:flex;flex-direction:column}
+.plan-card .tag{align-self:flex-start;margin-bottom:12px}
+.plan-card .price{font-family:var(--display);font-weight:700;font-size:1.9rem;letter-spacing:-.015em;line-height:1.05;margin:8px 0 12px}
+.plan-card ul{margin:0 0 16px}
+.plan-card .btn{margin-top:auto;justify-content:center}
+.pay-col .card + .card{margin-top:0}
+@media(max-width:760px){.pay-grid{grid-template-columns:1fr}}
