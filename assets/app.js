@@ -257,7 +257,7 @@
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
       seen.unobserve(e.target);
-      e.target.style.animationDelay = n++ * 90 + 'ms';
+      e.target.style.animationDelay = Math.min(n++, 4) * 70 + 'ms';
       e.target.classList.add('in');
     });
   }, { rootMargin: '250px 0px 250px 0px' });
