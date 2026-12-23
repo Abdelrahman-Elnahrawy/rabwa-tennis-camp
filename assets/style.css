@@ -375,7 +375,7 @@ table.bands td:nth-child(n+4),table.bands th:nth-child(n+4){white-space:nowrap}
 /* self-drawing court */
 .court{position:absolute;inset:0;opacity:.3;pointer-events:none}
 .court svg{position:absolute;right:4%;top:5%;width:38%;height:52%}
-.court path{stroke-dasharray:1;animation:draw 3.8s ease both}
+.court path{stroke-dasharray:1;animation:draw 5.7s ease both}
 @keyframes draw{from{stroke-dashoffset:1}}
 @media(max-width:860px){.court{opacity:.12}.court svg{width:70%;height:90%}}
 
