@@ -15,7 +15,6 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 | `index.html` | Home — positioning, the two groups, why-this-camp, price snapshots |
 | `program.html` | Training volumes vs published guidance, both group programmes, intensity distribution, 3-court capacity model |
 | `schedule.html` | Daily timetables for both groups, plus the rest-day protocol |
-| `coaches.html` | Head coach, team roles, what the camp promises on court |
 | `pricing.html` | Fees, deposit, payment methods for Egypt, refund policy, cost-per-hour comparison |
 | `register.html` | Registration form → composes a WhatsApp message (**no server, no payment on site**) |
 | `faq.html` | 16 questions, with FAQPage structured data for Google |
@@ -30,7 +29,7 @@ No build step, no framework, no dependencies to install. Open `index.html` and i
 
 1. **Photos.** Nine of the ten photos on the site (`assets/img/*.webp`) are **AI-generated concept images** supplied as visual placeholders — not real camp photos. The courts aerial (`courts-aerial.webp`) is a **real photo** of the venue. Replace the remaining nine with real photos (same filenames, 1600px wide, WebP) before launch; the mapping is in the Photos section below. The 1200×630 `assets/og.png` link preview is still a rendered placeholder card.
 2. **Venue.** Named as Al Rabwa Clubhouse, Sheikh Zayed (from the shared Google Maps pin). Still to confirm with the club: gate instructions to include in the booking message.
-3. **Coach profile.** `coaches.html` needs real certifications (ITF / USPTA / PTR level), years coaching and playing history. This is the block parents check hardest.
+3. **Coach profile.** The home page carries Walid Mazen's record (ranked 9th in Egypt, ITF circuit, 7 years coaching). Add certifications (ITF / USPTA / PTR level) and playing history when confirmed.
 4. **Email address.** Still `info@rabwacamp.com` — change if the camp uses a different one.
 5. **Legal page.** Legal entity, commercial registration number, and an **Arabic** version of the privacy notice — required under Egyptian PDPL, not optional.
 6. **Test the form end to end** on a real phone: submit → WhatsApp opens → message contains every field → price is correct.
@@ -62,7 +61,7 @@ All images live in `assets/img/` as WebP (82 quality, max 1280 px wide, ~1.5 MB 
 | `gear.webp` | `index.html` gallery | Kit flat lay |
 | `ball-strings.webp` | `index.html` gallery | Macro of ball on strings |
 | `serve.webp` | `index.html` — "The shape of a day" | Serve on clay |
-| `coach-walid.webp` | `coaches.html` | Head coach portrait (2:3) |
+| `coach-walid.webp` | `index.html` — coach section | Head coach portrait (2:3) |
 | `juniors-coaching.webp` | `program.html` — Sources panel | Coach briefing with two juniors |
 
 Gallery captions are in `index.html`; image boxes use CSS `aspect-ratio` + `object-fit: cover`, so replacement files can be any orientation, though 4:3, 16:9 (aerial) and 2:3 (portrait) need the least cropping.
