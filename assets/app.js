@@ -22,6 +22,11 @@
   var CAMP_WA = '201103660450';
   // Apps Script web app URL (see backend/SETUP.md). Empty = WhatsApp only, nothing is saved.
   var ENDPOINT = '';
+  // Read the current backend address; if the file is missing the form falls back to WhatsApp.
+  fetch('assets/backend.json', { cache: 'no-store' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (c) { if (c && typeof c.endpoint === 'string') ENDPOINT = c.endpoint; })
+    .catch(function () {});
   var CONSENT_VERSION = '2026-12-draft';
 
   /* Rate card: `weekly` = one week, `both` = the total for both weeks.
