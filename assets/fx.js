@@ -1,0 +1,81 @@
+/* Home page interactions. All figures mirror program.html and pricing.html. */
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // countdown, in Cairo time
+  var days = Math.ceil((new Date('2026-12-27T00:00:00+02:00') - Date.now()) / 864e5), count = $('#countdown');
+  if (count) {
+    count.textContent = days > 0 ? days + (days === 1 ? ' day' : ' days') + ' to first serve' : 'The camp is on now';
+    count.hidden = Date.now() > new Date('2027-01-08T00:00:00+02:00');
+  }
+
+  // age slider
+  var age = $('#fx-age');
+  function group() {
+    var a = +age.value, jr = a < 14;
+    $('#fx-age-out').textContent = a;
+    $('#fx-group').textContent = jr ? 'Group B · Junior Competitive' : 'Group A · Performance';
+    $('#fx-hours').textContent = (a < 13 ? '2' : a === 13 ? '2.5' : a < 18 ? '4' : '4.5') + ' h a day';
+    $('#fx-price').textContent = jr ? 'EGP 2,100 (3 days) or 3,500 (5 days) a week' : 'EGP 3,000 (3 days) or 5,000 (5 days) a week';
+  }
+  if (age) { age.oninput = group; group(); }
+
+  // a row of toggle buttons that writes the picked item's text into `out`
+  function picker(box, out, items, label, start) {
+    box.textContent = '';
+    var buttons = items.map(function (item) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      label(b, item);
+      b.onclick = function () {
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+        out.textContent = item[item.length - 1];
+      };
+      box.appendChild(b);
+      return b;
+    });
+    buttons[start || 0].click();
+  }
+
+  // day timeline: [start, block, minutes, detail]
+  var DAY = {
+    'Group A': [['09:45', 'Check-in', 15, 'Sleep, soreness, motivation and hydration check.'], ['10:00', 'Tennis 1', 90, 'Technical work, the highest quality while fresh.'], ['11:30', 'Refuel', 20, 'Fluid, fruit and shade.'], ['11:50', 'Fitness', 75, 'Speed, power, strength or prevention, rotating by day.'], ['13:05', 'Lunch', 85, 'Healthy meal provided. No training.'], ['14:30', 'Mental', 30, 'Mental skills, then Q&A with professional players.'], ['15:00', 'Tennis 2', 90, 'Tactics, patterns, live points and match play.'], ['16:30', 'Cool-down', 15, 'Stretch, debrief and tomorrow’s target.']],
+    'Ages 10–12': [['09:45', 'Check-in', 15, 'Parent sign-in and water bottle filled.'], ['10:00', 'Athletic', 30, 'Movement skills, coordination and injury prevention.'], ['10:30', 'Break', 10, 'Supervised water and shade.'], ['10:40', 'Tennis', 90, 'Technical theme, tactical game and match play.'], ['12:10', 'Cool-down', 15, 'Stretch, one thing learned, pick-up at 12:25.']],
+    'Age 13': [['09:45', 'Check-in', 15, 'Parent sign-in and water bottle filled.'], ['10:00', 'Athletic', 45, 'Movement skills, coordination and injury prevention.'], ['10:45', 'Break', 10, 'Supervised water and shade.'], ['10:55', 'Tennis', 105, 'Technical theme, tactical game and match play.'], ['12:40', 'Cool-down', 15, 'Stretch, one thing learned, pick-up at 12:55.']]
+  };
+  var tabs = $('#fx-tabs');
+  if (tabs) picker(tabs, { set textContent(name) {
+    picker($('#fx-line'), $('#fx-block'), DAY[name], function (b, i) {
+      b.style.flexGrow = i[2];
+      b.innerHTML = '<small>' + i[0] + '</small>' + i[1];
+    }, 1);
+  } }, Object.keys(DAY).map(function (k) { return [k]; }), function (b, i) { b.textContent = i[0]; });
+
+  // load chart: [level 1-4, detail]
+  var LOAD = [[2, 'Day 1, moderate: video baseline, movement screen, technical reset.'], [4, 'Day 2, high: first full conditioning block, serve and return load.'], [1, 'Day 3, light: individual technical work. A planned dip.'], [4, 'Day 4, high: tactics under fatigue and live points.'], [3, 'Day 5, match play: scored competition, then review.'], [2, 'Day 6, moderate: back after two rest days, mobility emphasis.'], [4, 'Day 7, high: heaviest tennis day for Group A.'], [1, 'Day 8, light: technique and video review.'], [4, 'Day 9, high: match simulation under scoring pressure.'], [3, 'Day 10, competition: round robin and your 12-week plan.']];
+  var chart = $('#fx-chart'), n = 0;
+  if (chart) picker(chart, $('#fx-day'), LOAD, function (b, i) {
+    b.style.setProperty('--h', i[0] * 25 + '%');
+    b.className = 'l' + i[0];
+    b.textContent = ++n;
+    b.setAttribute('aria-label', i[1]);
+  });
+
+  // count the stats up when they scroll into view
+  if (!still && 'IntersectionObserver' in window) {
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        seen.unobserve(e.target);
+        var el = e.target, end = parseFloat(el.textContent), unit = el.textContent.replace(/[\d.]/g, ''), t0;
+        requestAnimationFrame(function step(t) {
+          var p = Math.min((t - (t0 = t0 || t)) / 1200, 1);
+          el.textContent = (p < 1 ? Math.floor(end * p) : end) + unit;
+          if (p < 1) requestAnimationFrame(step);
+        });
+      });
+    });
+    document.querySelectorAll('.stats b').forEach(function (b) { seen.observe(b); });
+  }
+})();

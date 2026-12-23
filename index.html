@@ -68,19 +68,11 @@
 <main id="main">
 
   <section class="hero">
-    <div class="court-mark" aria-hidden="true">
-      <svg viewBox="0 0 1000 600" preserveAspectRatio="xMaxYMid slice" fill="none" stroke="#D7F24A" stroke-width="1.5">
-        <line x1="700" y1="-40" x2="700" y2="640"/>
-        <line x1="840" y1="-40" x2="840" y2="640"/>
-        <line x1="980" y1="-40" x2="980" y2="640"/>
-        <line x1="980" y1="0" x2="980" y2="600" stroke-width="6"/>
-      </svg>
-    </div>
     <div class="wrap hero-inner">
       <div class="hero-grid">
         <div>
-          <p class="eyebrow" style="color:#D8DACB">Winter intensive · 2026/27</p>
-          <h1 class="display" style="margin-top:14px;font-size:clamp(2rem,4.6vw,3.6rem);max-width:24ch">Winter tennis camp<br>for competitive players<br><em>10–25.</em></h1>
+          <p class="eyebrow" style="color:#D8DACB">Winter intensive · 2026/27 <span id="countdown" hidden></span></p>
+          <h1 class="display" style="margin-top:14px;font-size:clamp(2rem,4.6vw,3.6rem);max-width:24ch">Winter tennis camp<br>for competitive players<br><em>10–25<span class="ball-dot" aria-hidden="true"></span><span class="skip">.</span></em></h1>
           <p class="lede">Sheikh Zayed · 27 Dec 2026 – 7 Jan 2027. Ten training days on three courts at Al Rabwa Club, led by <strong>Walid Mazen — ranked 9th in Egypt, seven years coaching top players</strong>. Hard and light days planned so players don't burn out or get injured, individual technical work and real match play.</p>
           <div class="btn-row">
             <a class="btn ball" href="register.html">Reserve a place</a>
@@ -153,6 +145,27 @@
     </div>
   </section>
 
+  <section class="fx tight">
+    <div class="wrap split">
+      <div class="card">
+        <h2 class="h3">Find your group</h2>
+        <label for="fx-age" style="display:block;margin-top:12px">Player age: <strong id="fx-age-out">13</strong></label>
+        <input id="fx-age" type="range" min="10" max="25" value="13">
+        <div aria-live="polite">
+          <p class="fx-big" id="fx-hours"></p>
+          <p style="margin:8px 0 0"><strong id="fx-group"></strong><br><span id="fx-price"></span></p>
+        </div>
+        <a class="btn ball" href="register.html" style="margin-top:18px">Reserve a place</a>
+      </div>
+      <div class="card">
+        <h2 class="h3">Hard days, light days</h2>
+        <p class="small muted" style="margin:8px 0 14px">Relative load over the ten days. Tap a bar.</p>
+        <div id="fx-chart"></div>
+        <p class="fx-out" id="fx-day" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
   <section class="band">
     <div class="wrap">
       <div class="sec-head">
@@ -219,6 +232,15 @@
         <img src="assets/img/serve.webp" width="1248" height="832" alt="Player in a white shirt tossing the ball up for a serve on a clay court" loading="lazy" decoding="async">
         <figcaption>Illustration: serve session · clay, 3 courts</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="fx tight">
+    <div class="wrap">
+      <h2 class="h3" style="margin-bottom:14px">Walk through a day</h2>
+      <div id="fx-tabs"></div>
+      <div id="fx-line"></div>
+      <p class="fx-out" id="fx-block" aria-live="polite"></p>
     </div>
   </section>
 
@@ -363,5 +385,6 @@
 </div>
 
 <script src="assets/app.js"></script>
+<script src="assets/fx.js"></script>
 </body>
 </html>
