@@ -27,10 +27,9 @@
 }
 
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;background:var(--ink);overflow-x:clip}
+html{-webkit-text-size-adjust:100%;background:var(--ink)}
 body{
   margin:0;
-  overflow-x:clip;
   background:var(--paper);
   color:var(--text);
   font-family:var(--body);
