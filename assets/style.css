@@ -382,7 +382,6 @@ table.bands td:nth-child(n+4),table.bands th:nth-child(n+4){white-space:nowrap}
 .rally{position:absolute;left:0;right:0;bottom:-3px;height:3px;background:rgba(215,242,74,.2)}
 .rally::before{content:"";position:absolute;inset:0;background:var(--ball);transform-origin:left;transform:scaleX(var(--p,0))}
 .rally i{position:absolute;top:-11px;left:calc(4px + var(--p,0) * (100% - 30px));width:22px;height:22px;rotate:calc(var(--p,0) * 2160deg);background:url(ball.svg) center/contain no-repeat}
-.rv:not(.in){opacity:0}
 .rv.in{animation:rise .6s backwards}
 @keyframes rise{from{opacity:0;translate:0 34px}}
 @media print{.rv:not(.in){opacity:1}}

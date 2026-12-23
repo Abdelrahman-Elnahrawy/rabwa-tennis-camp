@@ -261,8 +261,20 @@
       e.target.classList.add('in');
     });
   }, { rootMargin: '250px 0px 250px 0px' });
-  document.querySelectorAll('.sec-head, .cell, .card, .day, .photo').forEach(function (el) {
+  var items = [].slice.call(document.querySelectorAll('.sec-head, .cell, .card, .day, .photo'));
+  items.forEach(function (el) {
     el.classList.add('rv');
     seen.observe(el);
   });
+  // Safety net: anything the observer misses (fast jumps, odd browsers) is revealed on scroll or after a moment.
+  function sweep() {
+    items.forEach(function (el) {
+      if (el.classList.contains('in')) return;
+      var r = el.getBoundingClientRect();
+      if (r.top < innerHeight * 1.1) { el.classList.add('in'); seen.unobserve(el); }
+    });
+  }
+  addEventListener('scroll', sweep, { passive: true });
+  setTimeout(sweep, 900);
+  addEventListener('load', sweep);
 })();
