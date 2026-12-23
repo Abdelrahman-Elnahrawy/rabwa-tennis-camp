@@ -16,7 +16,7 @@
     var a = +age.value, jr = a < 14;
     $('#fx-age-out').textContent = a;
     $('#fx-group').textContent = jr ? 'Group B · Junior Competitive' : 'Group A · Performance';
-    $('#fx-hours').textContent = (a < 13 ? '2' : a === 13 ? '2.5' : a < 18 ? '4' : '4.5') + ' h a day';
+    $('#fx-hours').textContent = (jr ? '3 h 30 min' : '6 h 30 min') + ' a day';
     $('#fx-price').textContent = jr ? 'EGP 2,100 (3 days) or 3,500 (5 days) a week' : 'EGP 3,000 (3 days) or 5,000 (5 days) a week';
   }
   if (age) { age.oninput = group; group(); }
@@ -40,9 +40,9 @@
 
   // day timeline: [start, block, minutes, detail]
   var DAY = {
-    'Group A': [['09:45', 'Check-in', 15, 'Sleep, soreness, motivation and hydration check.'], ['10:00', 'Tennis 1', 90, 'Technical work, the highest quality while fresh.'], ['11:30', 'Refuel', 20, 'Fluid, fruit and shade.'], ['11:50', 'Fitness', 75, 'Speed, power, strength or prevention, rotating by day.'], ['13:05', 'Lunch', 85, 'Healthy meal provided. No training.'], ['14:30', 'Mental', 30, 'Mental skills, then Q&A with professional players.'], ['15:00', 'Tennis 2', 90, 'Tactics, patterns, live points and match play.'], ['16:30', 'Cool-down', 15, 'Stretch, debrief and tomorrow’s target.']],
-    'Ages 10–12': [['09:45', 'Check-in', 15, 'Parent sign-in and water bottle filled.'], ['10:00', 'Athletic', 30, 'Movement skills, coordination and injury prevention.'], ['10:30', 'Break', 10, 'Supervised water and shade.'], ['10:40', 'Tennis', 90, 'Technical theme, tactical game and match play.'], ['12:10', 'Cool-down', 15, 'Stretch, one thing learned, pick-up at 12:25.']],
-    'Age 13': [['09:45', 'Check-in', 15, 'Parent sign-in and water bottle filled.'], ['10:00', 'Athletic', 45, 'Movement skills, coordination and injury prevention.'], ['10:45', 'Break', 10, 'Supervised water and shade.'], ['10:55', 'Tennis', 105, 'Technical theme, tactical game and match play.'], ['12:40', 'Cool-down', 15, 'Stretch, one thing learned, pick-up at 12:55.']]
+    'Group A': [['9:45 am', 'Check-in', 15, 'Sleep, soreness, motivation and hydration check.'], ['10:00 am', 'Tennis 1', 90, 'Technical work, the highest quality while fresh.'], ['11:30 am', 'Refuel', 20, 'Fluid, fruit and shade.'], ['11:50 am', 'Fitness', 90, 'Speed, power, strength or prevention, rotating by day.'], ['1:20 pm', 'Lunch', 55, 'Healthy meal provided. No training.'], ['2:15 pm', 'Mental', 30, 'Mental skills, then Q&A with professional players.'], ['2:45 pm', 'Tennis 2', 90, 'Tactics, patterns, live points and match play.'], ['4:15 pm', 'Cool-down', 15, 'Stretch, debrief and tomorrow’s target.']],
+    'Ages 10–12': [['9:45 am', 'Check-in', 15, 'Parent sign-in and water bottle filled.'], ['10:00 am', 'Athletic', 30, 'Movement skills, coordination and injury prevention.'], ['10:30 am', 'Break', 10, 'Supervised water and shade.'], ['10:40 am', 'Tennis', 90, 'Technical theme, tactical game and match play.'], ['12:10 pm', 'Cool-down', 15, 'Stretch and one thing learned.'], ['12:25 pm', 'Mentoring', 30, 'Targets, video clips and self-development with the coach.'], ['12:55 pm', 'Mental', 35, 'Mental skills and Q&A with professional players, in the shade.']],
+    'Age 13': [['9:45 am', 'Check-in', 15, 'Parent sign-in and water bottle filled.'], ['10:00 am', 'Athletic', 45, 'Movement skills, coordination and injury prevention.'], ['10:45 am', 'Break', 10, 'Supervised water and shade.'], ['10:55 am', 'Tennis', 105, 'Technical theme, tactical game and match play.'], ['12:40 pm', 'Cool-down', 15, 'Stretch and one thing learned.'], ['12:55 pm', 'Mental', 35, 'Mental skills and Q&A with professional players, in the shade.']]
   };
   var tabs = $('#fx-tabs');
   if (tabs) picker(tabs, { set textContent(name) {

@@ -361,3 +361,8 @@ section.band-dark::before{margin-bottom:clamp(30px,5vw,66px)}
 .plan-card .btn{margin-top:auto;justify-content:center}
 .pay-col .card + .card{margin-top:0}
 @media(max-width:760px){.pay-grid{grid-template-columns:1fr}}
+
+.band-dark td.time,table td.time{color:var(--ink-3)}
+.band-dark td.time{color:#C9D2C0}
+
+table.bands td:nth-child(n+4),table.bands th:nth-child(n+4){white-space:nowrap}
